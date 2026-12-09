@@ -1,1 +1,1 @@
-{"name":"JIBOS Web","short_name":"JIBOS","start_url":"./index.html","display":"standalone","background_color":"#101712","theme_color":"#00ff00","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+{"name": "JIBOS Web", "short_name": "JIBOS", "start_url": "./index.html", "display": "standalone", "background_color": "#101712", "theme_color": "#00ff00", "icons": [{"src": "icon.png?v=4", "sizes": "512x512", "type": "image/png"}]}
