@@ -1,0 +1,13 @@
+JIBOS Web — Font notices
+
+IPAex明朝: IPA Font License Agreement v1.0
+See IPA_Font_License_Agreement_v1.0.txt
+Source: https://moji.or.jp/ipafont/
+
+崇羲篆體 (Chong Xi Small Seal)
+Typeface © Academia Sinica. 2022.
+制作関係者: 王心怡、季旭昇
+CC BY-ND 3.0 TW or later
+https://creativecommons.org/licenses/by-nd/3.0/tw/
+Official source and terms: https://xiaoxue.iis.sinica.edu.tw/chongxi/copyright.htm
+Font files are to be distributed unchanged.
